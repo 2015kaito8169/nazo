@@ -1,0 +1,119 @@
+
+<head>
+  <meta charset="UTF-8">
+  <title>暗号を　解読せよ</title>
+  <style>
+    .blocked-bg {
+      background: #000 !important;
+      color: #f00 !important;
+      text-align: center;
+      padding-top: 100px;
+      font-family: sans-serif;
+    }
+
+    #soshin {
+      background: Blue;
+      color: white;
+      width: 200px;
+      height: 50px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body id="main-body">
+  <div id="content-wrapper">
+    <h1>ようこそ秘密のページへ</h1>
+    <br>
+    <h2>あなたに今からパスワードを解いてもらいます</h2>
+     下へスクロールすると解読方法が出てきます
+	<p>パスワードを入力</p>
+    <input type="password" id="pass">
+    <button id="soshin">認証する</button>
+  </div>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+<p　id="kaidoku">まずは以下のテキストを<br>秘密のパスワードはこちらから見ることができる<br>この方法をある方法で暗号化した　その方法がわかればURLがわかる<br>選択肢は以下の通りだ<br>base64<br>RAW<br>バイナリ<br>数値エンコード<br>である　ネットではエンコードサイトがたくさんあるそれで一個ずつデコードしてくれ　必ずたどり着く　そしたら<a href="">このページ</a>に飛んでくれそのページは文字を入力することが求められるそのコードを入力するとURLが発行されるそのサイトにアクセスすると404NOTFOUNDか真っ白な何も無いページが出てくる真っ白いページだったら成功だそのURL を記録して今度はそのサイトにHTTPリクエストを送ってほしいそうするとメッセージが出てくるその出てきたメッセージがパスワードだそのパスワードが正解だ</p>
+ <script>
+    (function() {
+      const storageKey = 'khuyIOYHIULLHFUYJjnmghkIHyiBIJgtyGilhyu';
+      const isCompleted = localStorage.getItem(storageKey);
+
+      if (isCompleted === "true") {
+        document.addEventListener("DOMContentLoaded", () => {
+          const body = document.getElementById('main-body');
+          body.classList.add('blocked-bg'); 
+          body.innerHTML = `
+            <h1>アクセス禁止</h1>
+            <p>あなたは既に正解に到達しました。<br>このページへのアクセス権は永久に失われています</p>
+          `;
+        });
+      }
+    })();
+
+    // 2. 認証ボタンの処理
+    const btn = document.getElementById('soshin');
+    if (btn) {
+      btn.addEventListener('click', () => {
+        const val = document.getElementById('pass').value;
+        const storageKey = 'khuyIOYHIULLHFUYJjnmghkIHyiBIJgtyGilhyu';
+
+        if (val === "k8N2vP4mR9sBwLx5Z1tQ6yU0cG7jH3fE9aM2dK5pW8qV4rN1xZ7bC0mY9lS3tG6j") {
+          alert("正解！でもこれが最後です このサイトにアクセスできるのは あなたのIPアドレスを記録しました");
+          localStorage.setItem(storageKey, 'true');
+          location.reload(); 
+        } else {
+          alert("不正解..残念！");
+        }
+      });
+    }
+  </script>
+</body>
